@@ -14,19 +14,43 @@
 
   <title>Phan Châu Thành — Product Designer</title>
   <meta name="description" content="Phan Châu Thành — Product designer into problem solving and code, exploring design engineering and intelligent software." />
+  <link rel="canonical" href="https://www.phanchauthanh.com/" />
+  <meta name="author" content="Phan Châu Thành" />
   <meta property="og:title" content="Phan Châu Thành — Product Designer" />
-  <meta property="og:description" content="Product designer into problem solving and code. Portfolio in progress." />
-  <meta property="og:url" content="https://phanchauthanh.com" />
+  <meta property="og:description" content="Product designer into problem solving and code, exploring design engineering and intelligent software." />
+  <meta property="og:url" content="https://www.phanchauthanh.com/" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="phanchauthanh.com" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://www.phanchauthanh.com/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Phan Châu Thành — Product Designer" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3f2ee" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0d0c" />
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231c1917'/><rect x='7' y='7' width='18' height='18' fill='none' stroke='%23e5634f' stroke-width='1.5'/><rect x='5' y='5' width='4' height='4' fill='%23e5634f'/><rect x='23' y='23' width='4' height='4' fill='%23e5634f'/></svg>" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-  <!-- Fonts with Vietnamese support: Newsreader (display), Be Vietnam Pro (text), JetBrains Mono (annotations) -->
+  <!-- Fonts with Vietnamese support: Newsreader (display), Be Vietnam Pro (text), JetBrains Mono (annotations).
+       Only the weights/axes in use are requested (Newsreader as a static opsz 48 instance) to keep downloads small. -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,48,400;1,48,400&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Phan Châu Thành",
+      "url": "https://www.phanchauthanh.com/",
+      "image": "https://www.phanchauthanh.com/og.png",
+      "jobTitle": "Product Designer",
+      "address": { "@type": "PostalAddress", "addressLocality": "Ho Chi Minh City", "addressCountry": "VN" },
+      "sameAs": ["https://www.linkedin.com/in/phanchauthanh/", "https://github.com/phanchauthanh22"]
+    }
+  </script>
 
   <style>
     /* ───────────── Tokens ───────────── */
@@ -116,6 +140,8 @@
     .icon-btn:hover { color: var(--ink); border-color: var(--ink-3); }
     .icon-btn:active { transform: scale(.92); }
     .icon-btn svg { width: 15px; height: 15px; }
+    .icon-btn { position: relative; }
+    .icon-btn::after { content: ""; position: absolute; inset: -6px; }   /* bigger touch target */
 
     .theme-toggle .moon { display: none; }
     @media (prefers-color-scheme: dark) {
@@ -443,6 +469,11 @@
       .block { grid-template-columns: 1fr; gap: 14px; padding: 36px 0; }
       .statusbar { margin: 0 -22px; padding: 9px 22px; }
       .statusbar .hide-sm { display: none; }
+
+      /* show the full email instead of truncating it */
+      .links a, .links button { gap: 12px; }
+      .links .k { width: 60px; }
+      .links .v { font-size: 14px; white-space: normal; overflow-wrap: anywhere; }
     }
   </style>
 </head>
@@ -531,7 +562,7 @@
           </li>
           <li>
             <button type="button" id="copy-email" data-email="phanchauthanh.work@gmail.com">
-              <span class="k">email</span><span class="v">phanchauthanh.work@gmail.com</span><span class="arrow swap"><span class="a">copy</span><span class="b">copied ✓</span></span>
+              <span class="k">email</span><span class="v">phanchauthanh.work<wbr>@gmail.com</span><span class="arrow swap"><span class="a">copy</span><span class="b">copied ✓</span></span>
             </button>
           </li>
         </ul>
